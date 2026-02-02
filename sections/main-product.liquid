@@ -89,13 +89,7 @@
             {%- case block.type -%}
               {%- when '@app' -%}
                 {% render block %}
-              {%- when 'text' -%}
-                <p
-                  class="product__text inline-richtext{% if block.settings.text_style == 'uppercase' %} caption-with-letter-spacing{% elsif block.settings.text_style == 'subtitle' %} subtitle{% endif %}"
-                  {{ block.shopify_attributes }}
-                >
-                  {{- block.settings.text -}}
-                </p>
+
               {%- when 'title' -%}
                 <div class="product__title" {{ block.shopify_attributes }}>
                   <h1>{{ product.title | escape }}</h1>
@@ -104,6 +98,7 @@
                       {{ product.title | escape }}
                     </h2>
                   </a>
+                  <p class="product__subtitle">Apple Watch Armband</p>
                 </div>
 
               {%- when 'price' -%}
@@ -117,6 +112,11 @@
                       {{ 'products.product.taxes_included' | t }}
                     </span>
                   {%- endif -%}
+                </div>
+
+                <div class="product__availability">
+                  <span class="availability__dot"></span>
+                  <span class="availability__text"> Auf Lager, in 2-3 Tagen bei dir </span>
                 </div>
 
                 {%- if product.quantity_price_breaks_configured? -%}

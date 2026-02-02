@@ -3664,13 +3664,6 @@ h6,
     padding: 18px 23px 25px 28px;
   }
 
-  .product__title {
-    margin-bottom: 6px;
-
-
-
-  }
-
   .product__title h1 {
     font-family: 'Montserrat', sans-serif;
     font-size: 25px;
@@ -3678,6 +3671,7 @@ h6,
     font-weight: 600;
     letter-spacing: 0;
     color: #000000;
+    margin-bottom: 12px;
   }
 
   .product-form__quantity,
@@ -3696,13 +3690,14 @@ h6,
 
   product-form .product-form__submit {
     width: 100%;
+    height: 52px;
     padding: 16px 18px;
     background: #1F47FF 0% 0% no-repeat padding-box;
     border-radius: 3px;
     opacity: 1;
     color: #ffffff;
     font-size: 18px;
-
+    font-weight: 500;
   }
 
   .swiper-button-prev,
@@ -3711,13 +3706,11 @@ h6,
   }
 }
 
-/* ===== Remove black border from Add to cart button ===== */
 product-form .product-form__submit {
   border: none !important;
   box-shadow: none !important;
 }
 
-/* Dawn button pseudo-elements */
 product-form .product-form__submit::before,
 product-form .product-form__submit::after {
   content: none !important;
@@ -3730,6 +3723,47 @@ product-form .product-form__submit::after {
   font-size: 18px;
   letter-spacing: 0px;
   color: #000000;
+  opacity: 1;
+}
+
+/* Product subtitle */
+.product__subtitle {
+  text-align: left;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  line-height: 22px;
+  font-weight: 500;
+  letter-spacing: 0px;
+  color: #000000;
+  opacity: 1;
+}
+
+.product__availability {
+  display: flex !important;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px !important;
+}
+
+.availability__dot {
+  display: inline-block;
+  width: 15px;
+  height: 15px;
+  background-color: #25A525;
+  border: 1px solid #25A525;
+  border-radius: 50%;
+  opacity: 1;
+  flex-shrink: 0;
+}
+
+.availability__text {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 15px;
+  line-height: 19px;
+  font-weight: 500;
+  letter-spacing: 0px;
+  color: #25A525;
   opacity: 1;
 }
 
@@ -3764,12 +3798,10 @@ product-form .product-form__submit::after {
     font-size: 16px;
   }
 
-
   .product-form__quantity,
   .quantity {
     display: none !important;
   }
-
 
   .shopify-payment-button {
     display: none !important;
@@ -3783,6 +3815,7 @@ product-form .product-form__submit::after {
   .product__title h1 {
     font-size: 22px;
     line-height: 28px;
+    margin-bottom: 10px;
   }
 
   .product__text.subtitle {
@@ -3803,51 +3836,4 @@ product-form .product-form__submit::after {
     max-width: 600px !important;
     width: 600px !important;
   }
-}
-
-
-
-
-
-
-
-.price__container {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: nowrap;
-}
-
-.price-item--regular {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 18px;
-  line-height: 22px;
-  font-weight: 600;
-  color: #000000;
-  text-decoration: line-through;
-}
-
-.price-item--sale,
-.price-item--last {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 18px;
-  line-height: 22px;
-  font-weight: 600;
-  color: #1F47FF;
-}
-
-.product__tax {
-  font-family: 'Montserrat', sans-serif;
-  font-size: 10px;
-  line-height: 13px;
-  font-weight: 500;
-  color: #000000;
-  margin-left: 6px;
-  white-space: nowrap;
-}
-
-.price-with-tax {
-  display: flex;
-  align-items: center;
-  gap: 6px;
 }
